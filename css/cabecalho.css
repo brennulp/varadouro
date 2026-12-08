@@ -1,0 +1,80 @@
+/* Cabeçalho (componente). Nomes no padrão BEM: bloco__elemento */
+.cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--branco);
+  border-bottom: 4px solid var(--verde);
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.cabecalho__conteudo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+.cabecalho__logo {
+  order: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--verde);
+  text-decoration: none;
+}
+.cabecalho__logo img {
+  border: 0;
+}
+.cabecalho__pedido {
+  order: 2;
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+}
+.menu {
+  order: 3;
+  flex-basis: 100%;
+}
+.menu__lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+.menu__link {
+  display: inline-block;
+  padding: 0.5rem 0;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+.menu__link:hover,
+.menu__link[aria-current="page"] {
+  border-bottom-color: var(--laranja);
+}
+
+/* A partir de 48rem: logo, menu e botão na mesma linha */
+@media (min-width: 48rem) {
+  .cabecalho__conteudo {
+    gap: 0.5rem 2rem;
+  }
+  .menu {
+    order: 2;
+    flex-basis: auto;
+  }
+  .cabecalho__pedido {
+    order: 3;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+  }
+  .menu__lista {
+    justify-content: flex-start;
+    gap: 0.5rem 1.5rem;
+  }
+}

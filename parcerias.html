@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <meta name="description" content="Conheça os fornecedores e os parceiros do Varadouro.">
+  <title>Parcerias | Varadouro</title>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cabecalho.css">
+  <link rel="stylesheet" href="css/rodape.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Ir para o conteúdo principal</a>
+  <!-- Cabeçalho: logo, menu (hambúrguer no celular, dropdown em Parcerias) e botão Fazer pedido -->
+  <div class="pagina">
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a class="cabecalho__logo" href="index.html" aria-label="Varadouro, página inicial">
+        <img src="img/logo.png" alt="" width="56" height="56"><span>Varadouro</span>
+      </a>
+      <button class="menu__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <svg class="menu__icone" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a class="menu__link" href="index.html">Início</a></li>
+          <li><a class="menu__link" href="sobre.html">Sobre e contato</a></li>
+          <li class="menu__item--sub"><a class="menu__link" href="parcerias.html" aria-current="page">Parcerias</a>
+            <ul class="submenu">
+              <li><a href="parcerias.html#fornecedores">Fornecedores</a></li>
+              <li><a href="parcerias.html#parceiros">Parceiros</a></li>
+              <li><a href="seja-parceiro.html">Seja parceiro</a></li>
+            </ul>
+          </li>
+          <li class="menu__item--sub"><a class="menu__link" href="catalogo.html">Explorar</a>
+            <ul class="submenu">
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li><a href="receitas.html">Receitas</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <a class="botao cabecalho__pedido" href="pedido.html">Fazer pedido</a>
+    </div>
+  </header>
+<!-- Conteúdo principal da página -->
+  <main id="conteudo" class="container">
+    <h1>Parcerias</h1>
+    <p>O Varadouro trabalha com produtores de várias regiões do Acre e com empresas que compram em grande quantidade. Conheça quem faz parte dessa rede.</p>
+    <ul>
+      <li><a href="#fornecedores">Fornecedores: de onde vêm os produtos</a></li>
+      <li><a href="#parceiros">Parceiros: quem compra e transforma os produtos</a></li>
+    </ul>
+    <p>Itens com a etiqueta <span class="etiqueta">em breve</span> chegam ao catálogo nos próximos meses.</p>
+
+    <!-- Fornecedores agrupados por região (CSS Grid) -->
+    <section id="fornecedores" aria-labelledby="t-fornecedores">
+      <h2 id="t-fornecedores">Nossos fornecedores</h2>
+      <p>Cada fornecedor fica em uma cidade ou região do Acre conhecida pela produção do item.</p>
+      <h3>Alto Acre</h3>
+      <div class="grade-cartoes"><article class="cartao-info"><h4>Associação Castanheiras do Alto Acre</h4><p class="cartao-info__local">Xapuri</p><ul><li>Castanha-da-amazônia</li></ul></article></div>
+      <h3>Baixo Acre</h3>
+      <div class="grade-cartoes"><article class="cartao-info"><h4>Sítio Três Bananeiras</h4><p class="cartao-info__local">Acrelândia</p><ul><li>Banana <span class="etiqueta">em breve</span></li></ul></article><article class="cartao-info"><h4>Café do Ramal</h4><p class="cartao-info__local">Acrelândia</p><ul><li>Café acreano</li></ul></article><article class="cartao-info"><h4>Roça Grande</h4><p class="cartao-info__local">Plácido de Castro</p><ul><li>Milho <span class="etiqueta">em breve</span></li><li>Arroz <span class="etiqueta">em breve</span></li><li>Feijão <span class="etiqueta">em breve</span></li></ul></article><article class="cartao-info"><h4>Meliponário Mel Nativo</h4><p class="cartao-info__local">Senador Guiomard</p><ul><li>Mel de abelha sem ferrão</li></ul></article><article class="cartao-info"><h4>Polpas da Mata</h4><p class="cartao-info__local">Rio Branco</p><ul><li>Polpa de cupuaçu</li><li>Polpa de buriti <span class="etiqueta">em breve</span></li></ul></article></div>
+      <h3>Juruá</h3>
+      <div class="grade-cartoes"><article class="cartao-info"><h4>Casa de Farinha Rio Juruá</h4><p class="cartao-info__local">Cruzeiro do Sul</p><ul><li>Farinha branca</li><li>Farinha amarela</li><li>Farinha de tapioca <span class="etiqueta">em breve</span></li></ul></article><article class="cartao-info"><h4>Sítio Boa Raiz</h4><p class="cartao-info__local">Mâncio Lima</p><ul><li>Mandioca descascada <span class="etiqueta">em breve</span></li></ul></article></div>
+      <h3>Purus</h3>
+      <div class="grade-cartoes"><article class="cartao-info"><h4>Prensa e Semente</h4><p class="cartao-info__local">Sena Madureira</p><ul><li>Óleo vegetal <span class="etiqueta">em breve</span></li><li>Sementes amazônicas <span class="etiqueta">em breve</span></li></ul></article></div>
+      <h3>Tarauacá-Envira</h3>
+      <div class="grade-cartoes"><article class="cartao-info"><h4>Açaí do Envira</h4><p class="cartao-info__local">Feijó</p><ul><li>Polpa de açaí</li></ul></article></div>
+    </section>
+
+    <!-- Parceiros compradores -->
+    <section id="parceiros" aria-labelledby="t-parceiros">
+      <h2 id="t-parceiros">Nossos parceiros</h2>
+      <p>Estes parceiros compram em grande quantidade para revender ou para transformar os produtos em comida.</p>
+      <div class="grade-cartoes"><article class="cartao-info"><h3>Restaurante Sabor da Mata</h3><p class="cartao-info__local">Restaurante, Rio Branco</p><p><strong>Compra:</strong></p><ul><li>Farinha amarela</li><li>Castanha</li><li>Banana <span class="etiqueta">em breve</span></li><li>Feijão <span class="etiqueta">em breve</span></li><li>Arroz <span class="etiqueta">em breve</span></li></ul><p><strong>Usa para:</strong> Pratos regionais</p></article><article class="cartao-info"><h3>Padaria Pão de Tapioca</h3><p class="cartao-info__local">Padaria, Rio Branco</p><p><strong>Compra:</strong></p><ul><li>Farinha de tapioca <span class="etiqueta">em breve</span></li><li>Milho <span class="etiqueta">em breve</span></li><li>Banana <span class="etiqueta">em breve</span></li></ul><p><strong>Usa para:</strong> Tapiocas, bolos e pães</p></article><article class="cartao-info"><h3>Sorveteria Polpa Doce</h3><p class="cartao-info__local">Sorveteria, Rio Branco</p><p><strong>Compra:</strong></p><ul><li>Polpa de cupuaçu</li><li>Polpa de açaí</li><li>Polpa de buriti <span class="etiqueta">em breve</span></li><li>Mel</li></ul><p><strong>Usa para:</strong> Sorvetes e picolés</p></article><article class="cartao-info"><h3>Cafeteria Grão do Acre</h3><p class="cartao-info__local">Cafeteria, Rio Branco</p><p><strong>Compra:</strong></p><ul><li>Café acreano</li><li>Castanha</li></ul><p><strong>Usa para:</strong> Café servido na casa e vendido em pacotes</p></article><article class="cartao-info"><h3>Doces da Floresta</h3><p class="cartao-info__local">Fábrica de doces, Rio Branco</p><p><strong>Compra:</strong></p><ul><li>Castanha</li><li>Polpa de buriti <span class="etiqueta">em breve</span></li><li>Mel</li></ul><p><strong>Usa para:</strong> Doces e barras de castanha</p></article><article class="cartao-info"><h3>Mercado Bom Dia</h3><p class="cartao-info__local">Supermercado, Rio Branco</p><p><strong>Compra:</strong></p><ul><li>Arroz <span class="etiqueta">em breve</span></li><li>Feijão <span class="etiqueta">em breve</span></li><li>Farinhas</li><li>Milho <span class="etiqueta">em breve</span></li></ul><p><strong>Usa para:</strong> Revenda ao consumidor</p></article><article class="cartao-info"><h3>Pousada Amanhecer Acreano</h3><p class="cartao-info__local">Pousada, Rio Branco</p><p><strong>Compra:</strong></p><ul><li>Café</li><li>Banana <span class="etiqueta">em breve</span></li><li>Tapioca <span class="etiqueta">em breve</span></li><li>Mel</li></ul><p><strong>Usa para:</strong> Café da manhã dos hóspedes</p></article><article class="cartao-info"><h3>Restaurante Beira do Juruá</h3><p class="cartao-info__local">Restaurante, Cruzeiro do Sul</p><p><strong>Compra:</strong></p><ul><li>Castanha</li><li>Café</li><li>Mel</li></ul><p><strong>Usa para:</strong> Pratos e sobremesas</p></article></div>
+    </section>
+  </main>
+<!-- Rodapé: marca, navegação, contato resumido e newsletter -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__colunas">
+        <div class="rodape__bloco">
+          <p class="rodape__marca">Varadouro</p>
+          <p>Sabores do Acre, com origem e qualidade.</p>
+        </div>
+        <nav class="rodape__bloco" aria-labelledby="rodape-navegue">
+          <h2 class="rodape__titulo" id="rodape-navegue">Navegue</h2>
+          <ul class="rodape__lista">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre e contato</a></li>
+            <li><a href="parcerias.html">Parcerias</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="receitas.html">Receitas</a></li>
+            <li><a href="seja-parceiro.html">Seja parceiro</a></li>
+          </ul>
+        </nav>
+        <div class="rodape__bloco">
+          <h2 class="rodape__titulo">Contato</h2>
+          <p class="rodape__contato">Rio Branco, Acre<br><a href="sobre.html#contato">Endereço, telefone e formulário</a></p>
+        </div>
+      </div>
+      <form class="rodape__newsletter" action="#" method="post" data-sucesso="Inscrição feita! Você receberá as novidades por e-mail.">
+        <label class="rodape__titulo" for="news-email">Receba novidades e ofertas</label>
+        <div class="rodape__campos">
+          <input id="news-email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" required>
+          <button class="botao" type="submit">Quero receber</button>
+        </div>
+        <p class="status" role="status"></p>
+      </form>
+      <p class="rodape__direitos">© 2026 Varadouro. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  </div>
+</body>
+</html>

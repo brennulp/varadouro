@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Envie o interesse em ser parceiro comprador do Varadouro.">
+  <title>Seja parceiro | Varadouro</title>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/tema-bootstrap.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#conteudo">Ir para o conteúdo principal</a>
+  <!-- Navbar do Bootstrap com Button Group e Dropdown -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom border-4 border-success sticky-top" aria-label="Principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="img/logo.png" alt="" width="44" height="44"><span>Varadouro</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="btn-group ms-lg-auto flex-wrap" role="group" aria-label="Páginas do site">
+          <a class="btn btn-outline-success" href="index.html">Início</a>
+          <a class="btn btn-outline-success" href="sobre.html">Sobre e contato</a>
+          <div class="btn-group" role="group">
+            <button type="button" class="btn btn-outline-success dropdown-toggle active" data-bs-toggle="dropdown" aria-expanded="false">Parcerias</button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="parcerias.html#fornecedores">Fornecedores</a></li>
+              <li><a class="dropdown-item" href="parcerias.html#parceiros">Parceiros</a></li>
+              <li><a class="dropdown-item active" href="seja-parceiro.html" aria-current="page">Seja parceiro</a></li>
+            </ul>
+          </div>
+          <a class="btn btn-outline-success" href="catalogo.html">Catálogo</a>
+          <a class="btn btn-outline-success" href="receitas.html">Receitas</a>
+        </div>
+        <a class="btn btn-cta ms-lg-3 mt-2 mt-lg-0" href="pedido.html">Fazer pedido</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo principal -->
+  <main id="conteudo" class="container py-4 py-lg-5">
+    <h1>Seja parceiro</h1>
+    <p class="lead">Restaurantes, padarias, mercados e fábricas de doces: conheça as condições e envie o seu interesse.</p>
+    <!-- Grid System: duas colunas -->
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="card shadow-sm"><div class="card-body p-4">
+          <h2 class="h4">Formulário de interesse</h2>
+          <form id="form-parceiro" class="needs-validation" action="#" method="post" novalidate>
+            <div class="mb-3"><label for="empresa" class="form-label">Nome da empresa *</label>
+              <input id="empresa" name="empresa" type="text" class="form-control" required><div class="invalid-feedback">Informe o nome da empresa.</div></div>
+            <div class="mb-3"><label for="tipo" class="form-label">Tipo de negócio *</label>
+              <select id="tipo" name="tipo" class="form-select" required><option value="">Escolha...</option><option>Restaurante</option><option>Padaria</option><option>Mercado</option><option>Fábrica de doces</option><option>Outro</option></select>
+              <div class="invalid-feedback">Escolha o tipo de negócio.</div></div>
+            <div class="row g-3 mb-3">
+              <div class="col-md-6"><label for="email" class="form-label">E-mail *</label><input id="email" name="email" type="email" class="form-control" required><div class="invalid-feedback">Digite um e-mail válido, como nome@exemplo.com.</div></div>
+              <div class="col-md-6"><label for="telefone" class="form-label">Telefone * <span class="badge text-bg-secondary" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Use DDD e número, como (68) 99999-9999">?</span></label>
+                <input id="telefone" name="telefone" type="tel" class="form-control" inputmode="tel" maxlength="15" placeholder="(68) 99999-9999" required><div class="invalid-feedback">Telefone inválido. Use o formato (68) 99999-9999.</div></div>
+            </div>
+            <div class="mb-3"><label for="mensagem" class="form-label">Mensagem</label><textarea id="mensagem" name="mensagem" class="form-control" rows="4"></textarea></div>
+            <button type="submit" class="btn btn-cta">Enviar interesse</button>
+            <div id="sucesso" class="alert alert-success mt-3 d-none" role="status">Recebemos o seu interesse! Entraremos em contato em até 2 dias úteis.</div>
+          </form>
+        </div></div>
+      </div>
+      <div class="col-lg-5">
+        <h2 class="h4">Vagas para novos parceiros</h2>
+        <p class="mb-1 fw-bold" id="rot-vagas">Parceiros ativos</p>
+        <div class="progress mb-4" role="progressbar" aria-labelledby="rot-vagas" aria-valuenow="67" aria-valuemin="0" aria-valuemax="100" style="height:2rem">
+          <div class="progress-bar fs-6" style="width:67%">8 de 12 vagas (67%)</div></div>
+        <h2 class="h4">Condições</h2>
+        <div class="table-responsive"><table class="table table-striped align-middle">
+          <caption class="caption-top">Condições por tipo de parceiro</caption>
+          <thead><tr><th scope="col">Tipo</th><th scope="col">Pedido mínimo</th><th scope="col">Entrega</th></tr></thead>
+          <tbody><tr><th scope="row">Restaurante</th><td>10 kg por mês</td><td>Semanal</td></tr>
+            <tr><th scope="row">Padaria</th><td>15 kg por mês</td><td>Quinzenal</td></tr>
+            <tr><th scope="row">Mercado</th><td>30 kg por mês</td><td>Semanal</td></tr></tbody>
+        </table></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-success text-white py-4 mt-5">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4"><p class="fs-4 fw-bold mb-1 titulo">Varadouro</p><p class="mb-0">Sabores do Acre, com origem e qualidade.</p></div>
+        <div class="col-md-4"><p class="fw-bold mb-1">Navegue</p>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre e contato</a></li><li><a href="parcerias.html">Parcerias</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li><li><a href="receitas.html">Receitas</a></li><li><a href="seja-parceiro.html">Seja parceiro</a></li>
+          </ul></div>
+        <div class="col-md-4"><p class="fw-bold mb-1">Contato</p><p class="mb-0">Rio Branco, Acre<br><a href="sobre.html#contato">Endereço, telefone e formulário</a></p></div>
+      </div>
+      <p class="small mt-3 mb-0">© 2026 Varadouro. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <script src="bootstrap/js/popper.min.js"></script>
+  <script src="bootstrap/js/bootstrap.min.js"></script>
+  <script src="js/paginas-bootstrap.js"></script>
+</body>
+</html>

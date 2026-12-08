@@ -1,0 +1,84 @@
+/* Rodapé (componente) */
+.rodape {
+  background-color: var(--verde);
+  color: var(--branco);
+  padding-top: 2.5rem;
+  padding-bottom: 1.5rem;
+}
+.rodape a {
+  color: var(--branco);
+}
+.rodape a:hover {
+  color: var(--destaque-claro);
+}
+.rodape :focus-visible {
+  outline-color: var(--destaque-claro);
+}
+.rodape__colunas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+.rodape__marca {
+  margin-bottom: 0.5rem;
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.rodape__titulo {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-family: var(--fonte-texto);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--destaque-claro);
+}
+.rodape__lista {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+.rodape__lista li {
+  margin-bottom: 0.5rem;
+}
+.rodape__contato {
+  font-style: normal;
+  margin-bottom: 0;
+}
+.rodape__newsletter {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+.rodape__campos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.rodape__campos input {
+  flex: 1 1 14rem;
+  max-width: 24rem;
+}
+.rodape .botao {
+  background-color: var(--branco);
+  color: var(--verde);
+}
+.rodape .botao:hover {
+  background-color: var(--destaque-claro);
+  color: var(--verde);
+}
+.rodape__direitos {
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: var(--destaque-claro);
+}
+
+/* A partir de 48rem: três colunas */
+@media (min-width: 48rem) {
+  .rodape__colunas {
+    grid-template-columns: 2fr 1fr 2fr;
+  }
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <meta name="description" content="Varadouro: produtos da floresta e da roça do Acre.">
+  <title>Início | Varadouro</title>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cabecalho.css">
+  <link rel="stylesheet" href="css/rodape.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Ir para o conteúdo principal</a>
+  <!-- Cabeçalho: logo, menu (hambúrguer no celular, dropdown em Parcerias) e botão Fazer pedido -->
+  <div class="pagina">
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a class="cabecalho__logo" href="index.html" aria-label="Varadouro, página inicial">
+        <img src="img/logo.png" alt="" width="56" height="56"><span>Varadouro</span>
+      </a>
+      <button class="menu__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <svg class="menu__icone" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a class="menu__link" href="index.html" aria-current="page">Início</a></li>
+          <li><a class="menu__link" href="sobre.html">Sobre e contato</a></li>
+          <li class="menu__item--sub"><a class="menu__link" href="parcerias.html">Parcerias</a>
+            <ul class="submenu">
+              <li><a href="parcerias.html#fornecedores">Fornecedores</a></li>
+              <li><a href="parcerias.html#parceiros">Parceiros</a></li>
+              <li><a href="seja-parceiro.html">Seja parceiro</a></li>
+            </ul>
+          </li>
+          <li class="menu__item--sub"><a class="menu__link" href="catalogo.html">Explorar</a>
+            <ul class="submenu">
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li><a href="receitas.html">Receitas</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <a class="botao cabecalho__pedido" href="pedido.html">Fazer pedido</a>
+    </div>
+  </header>
+  <!-- Conteúdo principal da página -->
+  <main id="conteudo" class="container">
+    <section class="abertura" aria-labelledby="t-inicio">
+      <div class="abertura__texto">
+        <h1 id="t-inicio">Do varadouro à sua mesa</h1>
+        <p>Produtos da floresta e da roça do Acre, escolhidos de quem produz e entregues com cuidado.</p>
+        <!-- Div com bordas arredondadas e fundo, formando um botão -->
+        <div class="botao-div"><a href="#produtos">Ver os produtos</a></div>
+      </div>
+      <img class="abertura__foto" src="img/paginas/abertura-home.jpg" alt="Mesa rústica com castanhas, mandioca, farinha, mel e açaí, sob uma placa que diz Acre, terra de gente forte e de sabores únicos" width="732" height="732">
+    </section>
+
+    <!-- Vídeo do YouTube incorporado (iframe) -->
+    <section id="video" aria-labelledby="t-video">
+      <h2 id="t-video">Conheça o Varadouro</h2>
+      <div class="video-youtube">
+        <iframe src="https://www.youtube-nocookie.com/embed/aLz96TJ3JEI" title="Acre: do varadouro para a sua mesa, vídeo de apresentação do Varadouro" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <p><a class="link-destaque" href="https://youtu.be/aLz96TJ3JEI" target="_blank" rel="noopener">Assistir no YouTube (abre em nova aba)</a></p>
+      <details class="transcricao">
+        <summary>Ler a transcrição do vídeo</summary>
+        <p>Aqui no Varadouro, você não só compra, mas também fortalece a evolução do comércio dos produtos da nossa região. Experimente, saboreie e adquira estes produtos, produzidos na terra do nosso Acre: sabores naturais. Retire na loja ou receba na sua casa. Não perca essa oportunidade de experimentar do que a nossa terra pode produzir.</p>
+        <p>Na tela final: Varadouro. Sabores do Acre, com origem e qualidade.</p>
+      </details>
+    </section>
+
+    <!-- Carrossel de produtos: criado inteiramente por JavaScript (js/site.js), uma imagem por vez -->
+    <section id="produtos" aria-labelledby="t-produtos">
+      <h2 id="t-produtos">Produtos</h2>
+      <div id="carrossel"></div>
+      <noscript><ul><li><a href="pedido.html#q-castanha">Castanha-da-amazônia 200 g</a></li><li><a href="pedido.html#q-farinha-branca">Farinha branca 1 kg</a></li><li><a href="pedido.html#q-farinha-amarela">Farinha amarela 1 kg</a></li><li><a href="pedido.html#q-acai">Polpa de açaí 400 g</a></li><li><a href="pedido.html#q-mel">Mel de abelha sem ferrão 250 ml</a></li><li><a href="pedido.html#q-cafe">Café acreano 250 g</a></li><li><a href="pedido.html#q-cupuacu">Polpa de cupuaçu 400 g</a></li></ul></noscript>
+    </section>
+
+    <!-- Lista de novos produtos (elemento gráfico em SVG no título) -->
+    <section class="em-breve" aria-labelledby="t-embreve">
+      <h2 id="t-embreve"><svg class="icone-folha" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15z" fill="#1f4d3a"/><path d="M5 19L14 10" stroke="#fff" stroke-width="1.5" fill="none"/></svg> Novos produtos em breve</h2>
+      <p>Estamos ampliando o catálogo com mais sabores do Acre.</p>
+      <ul>
+        <li><strong>Frutas, raízes e polpas:</strong> polpa de buriti, banana e mandioca descascada</li>
+        <li><strong>Grãos e farinhas:</strong> milho, arroz, feijão e farinha de tapioca</li>
+        <li><strong>Despensa:</strong> óleo vegetal, sementes amazônicas e molho de pimenta</li>
+      </ul>
+      <p>Quer saber quando chegarem? <a href="#news-email">Receba as novidades por e-mail.</a></p>
+    </section>
+
+    <!-- Iframe: página de propaganda -->
+    <section aria-labelledby="t-propaganda">
+      <h2 id="t-propaganda" class="so-leitor">Propaganda</h2>
+      <iframe class="propaganda" src="propaganda.html" title="Propaganda: molho de pimenta do Acre em breve" width="100%" height="240" loading="lazy"></iframe>
+    </section>
+
+    <!-- Motivos para comprar (lista) -->
+    <section aria-labelledby="t-motivos">
+      <h2 id="t-motivos">Por que comprar no Varadouro</h2>
+      <ul class="beneficios">
+        <li><strong>Origem rastreável</strong> Cada produto indica o fornecedor e o município de onde vem.</li>
+        <li><strong>Frescor e qualidade</strong> Produtos selecionados e embalados em Rio Branco.</li>
+        <li><strong>Entrega e retirada</strong> Receba em casa ou retire na loja.</li>
+        <li><strong>Vendas para empresas</strong> Condições para restaurantes, padarias e mercados.</li>
+      </ul>
+    </section>
+
+    <!-- Passos do pedido (lista ordenada com contador CSS) -->
+    <section aria-labelledby="t-como">
+      <h2 id="t-como">Como fazer seu pedido</h2>
+      <ol class="passos">
+        <li><strong>Escolha seus produtos</strong><p>Veja o catálogo e informe as quantidades.</p></li>
+        <li><strong>Informe seus dados</strong><p>Preencha o contato e o endereço de entrega ou retirada.</p></li>
+        <li><strong>Escolha o pagamento</strong><p>Pix, cartão ou pagamento na entrega.</p></li>
+        <li><strong>Receba em casa</strong><p>Entregamos em até 5 dias úteis.</p></li>
+      </ol>
+    </section>
+
+    <!-- Links para a página de Parcerias -->
+    <section aria-labelledby="t-rede">
+      <h2 id="t-rede">Nossa rede</h2>
+      <div class="rede">
+        <a class="cartao" href="parcerias.html#fornecedores"><span class="cartao__imagem"><img src="img/paginas/card-fornecedores.png" alt="" width="160" height="160" loading="lazy"></span>
+          <h3>Fornecedores</h3><p>Produtores de várias regiões do Acre, de onde vem cada produto.</p></a>
+        <a class="cartao" href="parcerias.html#parceiros"><span class="cartao__imagem"><img src="img/paginas/card-parceiros.png" alt="" width="160" height="160" loading="lazy"></span>
+          <h3>Parceiros</h3><p>Restaurantes, padarias e mercados que compram em grande quantidade.</p></a>
+      </div>
+    </section>
+  </main>
+<!-- Rodapé: marca, navegação, contato resumido e newsletter -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__colunas">
+        <div class="rodape__bloco">
+          <p class="rodape__marca">Varadouro</p>
+          <p>Sabores do Acre, com origem e qualidade.</p>
+        </div>
+        <nav class="rodape__bloco" aria-labelledby="rodape-navegue">
+          <h2 class="rodape__titulo" id="rodape-navegue">Navegue</h2>
+          <ul class="rodape__lista">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre e contato</a></li>
+            <li><a href="parcerias.html">Parcerias</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="receitas.html">Receitas</a></li>
+            <li><a href="seja-parceiro.html">Seja parceiro</a></li>
+          </ul>
+        </nav>
+        <div class="rodape__bloco">
+          <h2 class="rodape__titulo">Contato</h2>
+          <p class="rodape__contato">Rio Branco, Acre<br><a href="sobre.html#contato">Endereço, telefone e formulário</a></p>
+        </div>
+      </div>
+      <form class="rodape__newsletter" action="#" method="post" data-sucesso="Inscrição feita! Você receberá as novidades por e-mail.">
+        <label class="rodape__titulo" for="news-email">Receba novidades e ofertas</label>
+        <div class="rodape__campos">
+          <input id="news-email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" required>
+          <button class="botao" type="submit">Quero receber</button>
+        </div>
+        <p class="status" role="status"></p>
+      </form>
+      <p class="rodape__direitos">© 2026 Varadouro. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  </div>
+</body>
+</html>

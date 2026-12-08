@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Produtos do Acre disponíveis no Varadouro e os que chegam em breve.">
+  <title>Catálogo | Varadouro</title>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/tema-bootstrap.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#conteudo">Ir para o conteúdo principal</a>
+  <!-- Navbar do Bootstrap com Button Group e Dropdown -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom border-4 border-success sticky-top" aria-label="Principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="img/logo.png" alt="" width="44" height="44"><span>Varadouro</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="btn-group ms-lg-auto flex-wrap" role="group" aria-label="Páginas do site">
+          <a class="btn btn-outline-success" href="index.html">Início</a>
+          <a class="btn btn-outline-success" href="sobre.html">Sobre e contato</a>
+          <div class="btn-group" role="group">
+            <button type="button" class="btn btn-outline-success dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Parcerias</button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="parcerias.html#fornecedores">Fornecedores</a></li>
+              <li><a class="dropdown-item" href="parcerias.html#parceiros">Parceiros</a></li>
+              <li><a class="dropdown-item" href="seja-parceiro.html">Seja parceiro</a></li>
+            </ul>
+          </div>
+          <a class="btn btn-outline-success active" aria-current="page" href="catalogo.html">Catálogo</a>
+          <a class="btn btn-outline-success" href="receitas.html">Receitas</a>
+        </div>
+        <a class="btn btn-cta ms-lg-3 mt-2 mt-lg-0" href="pedido.html">Fazer pedido</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo principal -->
+  <main id="conteudo" class="container py-4 py-lg-5">
+    <h1>Catálogo de produtos</h1>
+    <p class="lead">Conheça o que o Varadouro tem hoje e o que está chegando.</p>
+
+    <!-- Progress Bar com rótulo -->
+    <p class="mb-1 fw-bold" id="rot-progresso">Catálogo disponível</p>
+    <div class="progress mb-5" role="progressbar" aria-labelledby="rot-progresso" aria-valuenow="44" aria-valuemin="0" aria-valuemax="100" style="height:2rem">
+      <div class="progress-bar fs-6" style="width:44%">7 de 16 produtos (44%)</div>
+    </div>
+
+    <!-- Dropdown de filtro + Grid System (row e col) + Cards -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+      <h2 class="h3 mb-0">Disponíveis agora</h2>
+      <div class="dropdown">
+        <button class="btn btn-outline-success dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Mostrar: <span id="filtro-rotulo">Todos</span></button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#" data-filtro="todos">Todos</a></li>
+          <li><a class="dropdown-item" href="#" data-filtro="farinhas">Farinhas</a></li>
+          <li><a class="dropdown-item" href="#" data-filtro="polpas">Polpas</a></li>
+          <li><a class="dropdown-item" href="#" data-filtro="outros">Castanha, mel e café</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-4 mb-5">
+      <div class="col" data-categoria="outros">
+        <div class="card h-100 shadow-sm">
+          <img src="img/produtos/pequenas/castanha.jpg" srcset="img/produtos/pequenas/castanha.jpg 400w, img/produtos/castanha.jpg 800w" sizes="(min-width:1200px) 270px, (min-width:992px) 30vw, (min-width:576px) 45vw, 92vw" class="card-img-top" alt="Castanhas-do-pará em um cesto de palha trançada" width="400" height="300" loading="lazy" decoding="async">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title">Castanha-da-amazônia 200 g</h3>
+            <p class="card-text">Coletada na floresta por famílias extrativistas. Crocante, boa pura ou em receitas.</p>
+            <p class="fw-bold text-cta mb-3">R$ 24,00</p>
+            <div class="mt-auto d-flex flex-wrap gap-2 align-items-center">
+              <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalProduto" data-id="castanha" data-nome="Castanha-da-amazônia 200 g" data-preco="R$ 24,00" data-texto="Coletada na floresta por famílias extrativistas. Crocante, boa pura ou em receitas." data-alt="Castanhas-do-pará em um cesto de palha trançada">Detalhes</button>
+              <span class="badge text-bg-success" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Disponível para pedido agora">Disponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-categoria="farinhas">
+        <div class="card h-100 shadow-sm">
+          <img src="img/produtos/pequenas/farinha-branca.jpg" srcset="img/produtos/pequenas/farinha-branca.jpg 400w, img/produtos/farinha-branca.jpg 800w" sizes="(min-width:1200px) 270px, (min-width:992px) 30vw, (min-width:576px) 45vw, 92vw" class="card-img-top" alt="Pacote de farinha branca de mandioca da marca Varadouro" width="400" height="300" loading="lazy" decoding="async">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title">Farinha branca 1 kg</h3>
+            <p class="card-text">Farinha de mandioca torrada, de cor clara. Combina com peixe, carnes e farofas.</p>
+            <p class="fw-bold text-cta mb-3">R$ 9,00</p>
+            <div class="mt-auto d-flex flex-wrap gap-2 align-items-center">
+              <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalProduto" data-id="farinha-branca" data-nome="Farinha branca 1 kg" data-preco="R$ 9,00" data-texto="Farinha de mandioca torrada, de cor clara. Combina com peixe, carnes e farofas." data-alt="Pacote de farinha branca de mandioca da marca Varadouro">Detalhes</button>
+              <span class="badge text-bg-success" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Disponível para pedido agora">Disponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-categoria="farinhas">
+        <div class="card h-100 shadow-sm">
+          <img src="img/produtos/pequenas/farinha-amarela.jpg" srcset="img/produtos/pequenas/farinha-amarela.jpg 400w, img/produtos/farinha-amarela.jpg 800w" sizes="(min-width:1200px) 270px, (min-width:992px) 30vw, (min-width:576px) 45vw, 92vw" class="card-img-top" alt="Pacote de farinha amarela de mandioca da marca Varadouro" width="400" height="300" loading="lazy" decoding="async">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title">Farinha amarela 1 kg</h3>
+            <p class="card-text">Farinha de mandioca torrada, de cor dourada e textura crocante.</p>
+            <p class="fw-bold text-cta mb-3">R$ 10,00</p>
+            <div class="mt-auto d-flex flex-wrap gap-2 align-items-center">
+              <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalProduto" data-id="farinha-amarela" data-nome="Farinha amarela 1 kg" data-preco="R$ 10,00" data-texto="Farinha de mandioca torrada, de cor dourada e textura crocante." data-alt="Pacote de farinha amarela de mandioca da marca Varadouro">Detalhes</button>
+              <span class="badge text-bg-success" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Disponível para pedido agora">Disponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-categoria="polpas">
+        <div class="card h-100 shadow-sm">
+          <img src="img/produtos/pequenas/acai.jpg" srcset="img/produtos/pequenas/acai.jpg 400w, img/produtos/acai.jpg 800w" sizes="(min-width:1200px) 270px, (min-width:992px) 30vw, (min-width:576px) 45vw, 92vw" class="card-img-top" alt="Tigela azul com polpa de açaí" width="400" height="300" loading="lazy" decoding="async">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title">Polpa de açaí 400 g</h3>
+            <p class="card-text">Polpa congelada e sem açúcar, de cor intensa. Para sucos, tigelas e sobremesas.</p>
+            <p class="fw-bold text-cta mb-3">R$ 18,00</p>
+            <div class="mt-auto d-flex flex-wrap gap-2 align-items-center">
+              <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalProduto" data-id="acai" data-nome="Polpa de açaí 400 g" data-preco="R$ 18,00" data-texto="Polpa congelada e sem açúcar, de cor intensa. Para sucos, tigelas e sobremesas." data-alt="Tigela azul com polpa de açaí">Detalhes</button>
+              <span class="badge text-bg-success" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Disponível para pedido agora">Disponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-categoria="outros">
+        <div class="card h-100 shadow-sm">
+          <img src="img/produtos/pequenas/mel.jpg" srcset="img/produtos/pequenas/mel.jpg 400w, img/produtos/mel.jpg 800w" sizes="(min-width:1200px) 270px, (min-width:992px) 30vw, (min-width:576px) 45vw, 92vw" class="card-img-top" alt="Pote de vidro com mel dourado sobre um tronco" width="400" height="300" loading="lazy" decoding="async">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title">Mel de abelha sem ferrão 250 ml</h3>
+            <p class="card-text">Mel de abelhas nativas, de sabor suave e aroma da floresta.</p>
+            <p class="fw-bold text-cta mb-3">R$ 38,00</p>
+            <div class="mt-auto d-flex flex-wrap gap-2 align-items-center">
+              <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalProduto" data-id="mel" data-nome="Mel de abelha sem ferrão 250 ml" data-preco="R$ 38,00" data-texto="Mel de abelhas nativas, de sabor suave e aroma da floresta." data-alt="Pote de vidro com mel dourado sobre um tronco">Detalhes</button>
+              <span class="badge text-bg-success" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Disponível para pedido agora">Disponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-categoria="outros">
+        <div class="card h-100 shadow-sm">
+          <img src="img/produtos/pequenas/cafe.jpg" srcset="img/produtos/pequenas/cafe.jpg 400w, img/produtos/cafe.jpg 800w" sizes="(min-width:1200px) 270px, (min-width:992px) 30vw, (min-width:576px) 45vw, 92vw" class="card-img-top" alt="Saca de juta com grãos de café" width="400" height="300" loading="lazy" decoding="async">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title">Café acreano 250 g</h3>
+            <p class="card-text">Café acreano em grãos, de aroma encorpado, para o café do dia a dia.</p>
+            <p class="fw-bold text-cta mb-3">R$ 19,00</p>
+            <div class="mt-auto d-flex flex-wrap gap-2 align-items-center">
+              <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalProduto" data-id="cafe" data-nome="Café acreano 250 g" data-preco="R$ 19,00" data-texto="Café acreano em grãos, de aroma encorpado, para o café do dia a dia." data-alt="Saca de juta com grãos de café">Detalhes</button>
+              <span class="badge text-bg-success" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Disponível para pedido agora">Disponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col" data-categoria="polpas">
+        <div class="card h-100 shadow-sm">
+          <img src="img/produtos/pequenas/cupuacu.jpg" srcset="img/produtos/pequenas/cupuacu.jpg 400w, img/produtos/cupuacu.jpg 800w" sizes="(min-width:1200px) 270px, (min-width:992px) 30vw, (min-width:576px) 45vw, 92vw" class="card-img-top" alt="Saco de polpa de cupuaçu ao lado de um cupuaçu aberto" width="400" height="300" loading="lazy" decoding="async">
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title">Polpa de cupuaçu 400 g</h3>
+            <p class="card-text">Polpa congelada e sem açúcar. Para sucos, cremes e sorvetes.</p>
+            <p class="fw-bold text-cta mb-3">R$ 16,00</p>
+            <div class="mt-auto d-flex flex-wrap gap-2 align-items-center">
+              <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalProduto" data-id="cupuacu" data-nome="Polpa de cupuaçu 400 g" data-preco="R$ 16,00" data-texto="Polpa congelada e sem açúcar. Para sucos, cremes e sorvetes." data-alt="Saco de polpa de cupuaçu ao lado de um cupuaçu aberto">Detalhes</button>
+              <span class="badge text-bg-success" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Disponível para pedido agora">Disponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="h3">Em breve</h2>
+    <div class="card"><div class="card-body">
+      <p>Estes produtos chegam ao catálogo nos próximos meses:</p>
+      <div><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Polpa de buriti</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Banana</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Mandioca descascada</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Milho em grão</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Arroz</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Feijão</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Farinha de tapioca</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Óleo vegetal</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Sementes amazônicas</span><span class="badge rounded-pill text-bg-light border me-1 mb-2" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Chega em breve ao catálogo">Molho de pimenta</span></div>
+    </div></div>
+
+    <!-- Modal acionado pelos botões Detalhes -->
+    <div class="modal fade" id="modalProduto" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header"><h2 class="modal-title h4" id="modalTitulo">Produto</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button></div>
+          <div class="modal-body"><div class="row g-3 align-items-center">
+            <div class="col-md-6"><img id="modalImg" class="img-fluid rounded" src="" alt="" width="800" height="600"></div>
+            <div class="col-md-6"><p id="modalTexto"></p><p class="fs-4 fw-bold text-cta" id="modalPreco"></p></div>
+          </div></div>
+          <div class="modal-footer"><button type="button" class="btn btn-outline-success" data-bs-dismiss="modal">Fechar</button><a id="modalLink" class="btn btn-cta" href="pedido.html">Pedir este produto</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-success text-white py-4 mt-5">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4"><p class="fs-4 fw-bold mb-1 titulo">Varadouro</p><p class="mb-0">Sabores do Acre, com origem e qualidade.</p></div>
+        <div class="col-md-4"><p class="fw-bold mb-1">Navegue</p>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre e contato</a></li><li><a href="parcerias.html">Parcerias</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li><li><a href="receitas.html">Receitas</a></li><li><a href="seja-parceiro.html">Seja parceiro</a></li>
+          </ul></div>
+        <div class="col-md-4"><p class="fw-bold mb-1">Contato</p><p class="mb-0">Rio Branco, Acre<br><a href="sobre.html#contato">Endereço, telefone e formulário</a></p></div>
+      </div>
+      <p class="small mt-3 mb-0">© 2026 Varadouro. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <script src="bootstrap/js/popper.min.js"></script>
+  <script src="bootstrap/js/bootstrap.min.js"></script>
+  <script src="js/paginas-bootstrap.js"></script>
+</body>
+</html>

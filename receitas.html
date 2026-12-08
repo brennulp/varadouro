@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Receitas com castanha, farinha, açaí e cupuaçu.">
+  <title>Receitas | Varadouro</title>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/tema-bootstrap.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#conteudo">Ir para o conteúdo principal</a>
+  <!-- Navbar do Bootstrap com Button Group e Dropdown -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom border-4 border-success sticky-top" aria-label="Principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="img/logo.png" alt="" width="44" height="44"><span>Varadouro</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="btn-group ms-lg-auto flex-wrap" role="group" aria-label="Páginas do site">
+          <a class="btn btn-outline-success" href="index.html">Início</a>
+          <a class="btn btn-outline-success" href="sobre.html">Sobre e contato</a>
+          <div class="btn-group" role="group">
+            <button type="button" class="btn btn-outline-success dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Parcerias</button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="parcerias.html#fornecedores">Fornecedores</a></li>
+              <li><a class="dropdown-item" href="parcerias.html#parceiros">Parceiros</a></li>
+              <li><a class="dropdown-item" href="seja-parceiro.html">Seja parceiro</a></li>
+            </ul>
+          </div>
+          <a class="btn btn-outline-success" href="catalogo.html">Catálogo</a>
+          <a class="btn btn-outline-success active" aria-current="page" href="receitas.html">Receitas</a>
+        </div>
+        <a class="btn btn-cta ms-lg-3 mt-2 mt-lg-0" href="pedido.html">Fazer pedido</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo principal -->
+  <main id="conteudo" class="container py-4 py-lg-5">
+    <h1>Receitas</h1>
+    <p class="lead">Ideias simples, com passo a passo completo, para experimentar os produtos do Acre.</p>
+    <!-- Cards em linha (Grid System) com ingredientes, tempo, porções e modo de preparo -->
+      <article class="card shadow-sm mb-4">
+        <div class="row g-0">
+          <div class="col-md-4"><img src="img/produtos/pequenas/farinha-amarela.jpg" srcset="img/produtos/pequenas/farinha-amarela.jpg 400w, img/produtos/farinha-amarela.jpg 800w" sizes="(min-width:768px) 30vw, 92vw" class="receita-img" alt="Pacote de farinha amarela de mandioca da marca Varadouro" width="400" height="300" loading="lazy" decoding="async"></div>
+          <div class="col-md-8"><div class="card-body p-4">
+            <h2 class="h4 card-title">Farofa de castanha</h2>
+            <p>Farofa dourada e crocante, com castanhas picadas. Acompanha peixe, carnes e arroz.</p>
+            <p class="mb-2">
+              <span class="badge text-bg-success me-1" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Tempo total, do preparo até servir">Tempo total: 30 minutos</span>
+              <span class="badge text-bg-secondary" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Quantidade de porções">Rende 4 porções</span>
+            </p>
+            <p class="mb-1 small fw-bold" id="dif0">Dificuldade</p>
+            <div class="progress mb-3" role="progressbar" aria-labelledby="dif0" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" data-bs-toggle="tooltip" data-bs-title="Quanto mais cheia a barra, mais trabalho dá a receita" style="height:1.5rem">
+              <div class="progress-bar" style="width:50%">Médio</div></div>
+            <div class="row">
+              <div class="col-lg-5"><h3 class="h6">Ingredientes</h3><ul><li>3 colheres (sopa) de manteiga</li><li>1/2 cebola média picadinha</li><li>1/2 xícara (chá) de castanhas picadas</li><li>2 xícaras (chá) de farinha amarela (cerca de 250 g)</li><li>Sal a gosto</li><li>1 colher (sopa) de cheiro-verde picado (opcional)</li></ul></div>
+              <div class="col-lg-7"><h3 class="h6">Antes de começar</h3><p>Frigideira larga, faca, tábua e colher de pau. Tempo de preparo: 10 minutos. Tempo no fogo: 15 minutos.</p></div>
+            </div>
+            <button class="btn btn-success" type="button" data-bs-toggle="collapse" data-bs-target="#prep0" aria-expanded="false" aria-controls="prep0">Ver modo de preparo</button>
+            <div class="collapse mt-3" id="prep0">
+              <h3 class="h6">Modo de preparo</h3>
+              <ol><li class="mb-2">Pique as castanhas em pedaços pequenos, sem triturar demais, para manterem a crocância. Reserve.</li><li class="mb-2">Em uma frigideira larga, em fogo médio, derreta a manteiga e refogue a cebola por 3 a 4 minutos, até ficar transparente.</li><li class="mb-2">Junte as castanhas e mexa por cerca de 2 minutos, até dourarem de leve e soltarem aroma. Atenção para não queimar, pois ficam amargas.</li><li class="mb-2">Abaixe o fogo e acrescente a farinha aos poucos, mexendo sempre, para ela absorver toda a manteiga.</li><li class="mb-2">Tempere com sal e continue mexendo por 5 a 7 minutos, até a farinha ficar dourada e soltinha.</li><li class="mb-2">Desligue o fogo, misture o cheiro-verde e sirva ainda morna.</li></ol>
+              <div class="alert alert-success" role="note"><strong>Dica:</strong> Se a farofa ficar seca, acrescente mais 1 colher de manteiga no final. Para mais sabor, doure a cebola com um dente de alho picado.</div>
+              <p class="small mb-0"><strong>Conservação:</strong> Guarde em pote fechado, na geladeira, por até 3 dias. Reaqueça na frigideira por 2 minutos para voltar a ficar crocante.</p>
+            </div>
+          </div></div>
+        </div>
+      </article>
+      <article class="card shadow-sm mb-4">
+        <div class="row g-0">
+          <div class="col-md-4"><img src="img/produtos/pequenas/acai.jpg" srcset="img/produtos/pequenas/acai.jpg 400w, img/produtos/acai.jpg 800w" sizes="(min-width:768px) 30vw, 92vw" class="receita-img" alt="Tigela azul com polpa de açaí roxa e cremosa" width="400" height="300" loading="lazy" decoding="async"></div>
+          <div class="col-md-8"><div class="card-body p-4">
+            <h2 class="h4 card-title">Tigela de açaí com mel e castanha</h2>
+            <p>Sobremesa gelada e cremosa, sem cozimento, com a doçura do mel e a crocância da castanha.</p>
+            <p class="mb-2">
+              <span class="badge text-bg-success me-1" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Tempo total, do preparo até servir">Tempo total: 10 minutos</span>
+              <span class="badge text-bg-secondary" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Quantidade de porções">Rende 2 porções</span>
+            </p>
+            <p class="mb-1 small fw-bold" id="dif1">Dificuldade</p>
+            <div class="progress mb-3" role="progressbar" aria-labelledby="dif1" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" data-bs-toggle="tooltip" data-bs-title="Quanto mais cheia a barra, mais trabalho dá a receita" style="height:1.5rem">
+              <div class="progress-bar" style="width:25%">Fácil</div></div>
+            <div class="row">
+              <div class="col-lg-5"><h3 class="h6">Ingredientes</h3><ul><li>400 g de polpa de açaí congelada (1 pacote)</li><li>1 banana madura (pode ser congelada em rodelas)</li><li>3 colheres (sopa) de água ou suco de laranja</li><li>2 colheres (sopa) de mel de abelha</li><li>2 colheres (sopa) de castanhas picadas</li></ul></div>
+              <div class="col-lg-7"><h3 class="h6">Antes de começar</h3><p>Liquidificador ou processador, 2 tigelas e colher. Tempo de preparo: 10 minutos. Sem cozimento.</p></div>
+            </div>
+            <button class="btn btn-success" type="button" data-bs-toggle="collapse" data-bs-target="#prep1" aria-expanded="false" aria-controls="prep1">Ver modo de preparo</button>
+            <div class="collapse mt-3" id="prep1">
+              <h3 class="h6">Modo de preparo</h3>
+              <ol><li class="mb-2">Retire a polpa do congelador 5 a 10 minutos antes de usar, para amolecer um pouco. Com o pacote fechado, bata-o sobre a bancada para quebrar a polpa em pedaços.</li><li class="mb-2">Coloque no liquidificador a polpa, a banana e 3 colheres de água ou suco.</li><li class="mb-2">Bata em velocidade baixa, empurrando a mistura com uma colher. Se precisar, acrescente líquido aos poucos, uma colher por vez.</li><li class="mb-2">Pare quando estiver cremosa e grossa, como sorvete. O ponto certo não é líquido.</li><li class="mb-2">Divida em duas tigelas e finalize com um fio de mel e as castanhas picadas.</li><li class="mb-2">Sirva imediatamente, para não derreter.</li></ol>
+              <div class="alert alert-success" role="note"><strong>Dica:</strong> Se a mistura ficar líquida demais, leve ao congelador por 10 a 15 minutos e mexa antes de servir. A polpa já vem sem açúcar, então adoce só no final, a gosto.</div>
+              <p class="small mb-0"><strong>Conservação:</strong> Prefira consumir na hora. Não congele de novo depois de descongelada.</p>
+            </div>
+          </div></div>
+        </div>
+      </article>
+      <article class="card shadow-sm mb-4">
+        <div class="row g-0">
+          <div class="col-md-4"><img src="img/produtos/pequenas/cupuacu.jpg" srcset="img/produtos/pequenas/cupuacu.jpg 400w, img/produtos/cupuacu.jpg 800w" sizes="(min-width:768px) 30vw, 92vw" class="receita-img" alt="Saco de polpa de cupuaçu ao lado de um cupuaçu aberto" width="400" height="300" loading="lazy" decoding="async"></div>
+          <div class="col-md-8"><div class="card-body p-4">
+            <h2 class="h4 card-title">Creme de cupuaçu</h2>
+            <p>Creme gelado, com o sabor marcante e levemente ácido do cupuaçu. Serve como sobremesa ou recheio.</p>
+            <p class="mb-2">
+              <span class="badge text-bg-success me-1" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Tempo total, do preparo até servir">Tempo total: 2 horas e 20 minutos</span>
+              <span class="badge text-bg-secondary" tabindex="0" data-bs-toggle="tooltip" data-bs-title="Quantidade de porções">Rende 6 porções</span>
+            </p>
+            <p class="mb-1 small fw-bold" id="dif2">Dificuldade</p>
+            <div class="progress mb-3" role="progressbar" aria-labelledby="dif2" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100" data-bs-toggle="tooltip" data-bs-title="Quanto mais cheia a barra, mais trabalho dá a receita" style="height:1.5rem">
+              <div class="progress-bar" style="width:35%">Fácil</div></div>
+            <div class="row">
+              <div class="col-lg-5"><h3 class="h6">Ingredientes</h3><ul><li>400 g de polpa de cupuaçu descongelada</li><li>1 lata (395 g) de leite condensado</li><li>1 caixinha (200 g) de creme de leite</li><li>Castanhas picadas para decorar (opcional)</li></ul></div>
+              <div class="col-lg-7"><h3 class="h6">Antes de começar</h3><p>Liquidificador, 6 taças e colher. Tempo de preparo: 20 minutos. Geladeira: pelo menos 2 horas.</p></div>
+            </div>
+            <button class="btn btn-success" type="button" data-bs-toggle="collapse" data-bs-target="#prep2" aria-expanded="false" aria-controls="prep2">Ver modo de preparo</button>
+            <div class="collapse mt-3" id="prep2">
+              <h3 class="h6">Modo de preparo</h3>
+              <ol><li class="mb-2">Descongele a polpa na geladeira, de um dia para o outro. Não use o micro-ondas, para manter o sabor.</li><li class="mb-2">No liquidificador, bata a polpa com o leite condensado por cerca de 1 minuto, até ficar lisa.</li><li class="mb-2">Acrescente o creme de leite e bata só por mais 30 segundos, apenas para misturar. Bater demais pode desandar o creme.</li><li class="mb-2">Prove. Se estiver ácido demais, junte 1 colher (sopa) de leite condensado e misture com uma colher.</li><li class="mb-2">Distribua em taças e leve à geladeira por pelo menos 2 horas, até firmar.</li><li class="mb-2">Sirva gelado, decorado com castanhas picadas.</li></ol>
+              <div class="alert alert-success" role="note"><strong>Dica:</strong> Para um sorvete caseiro, leve o creme ao congelador por 4 horas, mexendo uma vez depois de 1 hora. Também serve como recheio de bolos e tortas.</div>
+              <p class="small mb-0"><strong>Conservação:</strong> Cubra e guarde na geladeira por até 3 dias.</p>
+            </div>
+          </div></div>
+        </div>
+      </article>
+
+    <!-- Accordion -->
+    <h2 class="h3">Dicas de conservação</h2>
+    <div class="accordion" id="dicas">
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#d1" aria-expanded="true" aria-controls="d1">Castanhas</button></h3>
+        <div id="d1" class="accordion-collapse collapse show" data-bs-parent="#dicas"><div class="accordion-body">Guarde em pote bem fechado, em local seco e arejado, longe do sol.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#d2" aria-expanded="false" aria-controls="d2">Farinhas</button></h3>
+        <div id="d2" class="accordion-collapse collapse" data-bs-parent="#dicas"><div class="accordion-body">Mantenha em pote com tampa, longe da umidade, para continuar crocante.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#d3" aria-expanded="false" aria-controls="d3">Polpas congeladas</button></h3>
+        <div id="d3" class="accordion-collapse collapse" data-bs-parent="#dicas"><div class="accordion-body">Mantenha no congelador e, depois de descongelar, não congele de novo.</div></div></div>
+    </div>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-success text-white py-4 mt-5">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4"><p class="fs-4 fw-bold mb-1 titulo">Varadouro</p><p class="mb-0">Sabores do Acre, com origem e qualidade.</p></div>
+        <div class="col-md-4"><p class="fw-bold mb-1">Navegue</p>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre e contato</a></li><li><a href="parcerias.html">Parcerias</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li><li><a href="receitas.html">Receitas</a></li><li><a href="seja-parceiro.html">Seja parceiro</a></li>
+          </ul></div>
+        <div class="col-md-4"><p class="fw-bold mb-1">Contato</p><p class="mb-0">Rio Branco, Acre<br><a href="sobre.html#contato">Endereço, telefone e formulário</a></p></div>
+      </div>
+      <p class="small mt-3 mb-0">© 2026 Varadouro. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <script src="bootstrap/js/popper.min.js"></script>
+  <script src="bootstrap/js/bootstrap.min.js"></script>
+  <script src="js/paginas-bootstrap.js"></script>
+</body>
+</html>

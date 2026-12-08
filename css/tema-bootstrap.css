@@ -1,0 +1,27 @@
+/* Tema do Varadouro para as páginas feitas com Bootstrap */
+@font-face{font-family:"Lora";src:url("../fonts/lora-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("../fonts/source-sans-3-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("../fonts/source-sans-3-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("../fonts/source-sans-3-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--bs-body-font-family:"Source Sans 3",Arial,sans-serif;--bs-body-font-size:1.125rem;--bs-body-line-height:1.5;--bs-body-color:#26332c;--bs-body-bg:#f4f7f3;
+  --bs-success:#1f4d3a;--bs-success-rgb:31,77,58;--bs-link-color:#1f4d3a;--bs-link-color-rgb:31,77,58;--bs-link-hover-color:#a65200;--bs-link-hover-color-rgb:166,82,0}
+h1,h2,h3,h4,h5,h6,.navbar-brand,.titulo{font-family:"Lora",Georgia,serif;font-weight:700;color:#1f4d3a;line-height:1.5}
+.btn-success,.btn-outline-success{--bs-btn-focus-shadow-rgb:31,77,58}
+.btn-success{--bs-btn-bg:#1f4d3a;--bs-btn-border-color:#1f4d3a;--bs-btn-hover-bg:#173a2c;--bs-btn-hover-border-color:#173a2c;--bs-btn-active-bg:#173a2c;--bs-btn-active-border-color:#173a2c}
+.btn-outline-success{--bs-btn-color:#1f4d3a;--bs-btn-border-color:#1f4d3a;--bs-btn-hover-bg:#1f4d3a;--bs-btn-hover-border-color:#1f4d3a;--bs-btn-active-bg:#1f4d3a;--bs-btn-active-border-color:#1f4d3a}
+.btn-cta{--bs-btn-color:#fff;--bs-btn-bg:#a65200;--bs-btn-border-color:#a65200;--bs-btn-hover-color:#fff;--bs-btn-hover-bg:#7d3d00;--bs-btn-hover-border-color:#7d3d00;--bs-btn-active-color:#fff;--bs-btn-active-bg:#7d3d00;--bs-btn-active-border-color:#7d3d00;font-weight:700}
+.text-cta{color:#7d3d00}
+.progress{--bs-progress-bar-bg:#1f4d3a;--bs-progress-bg:#dfe9e1}
+.badge.text-bg-success{background-color:#1f4d3a!important}
+.navbar .btn-group .btn{font-weight:600}
+footer a{color:#fff}
+footer a:hover{color:#ffd9a0}
+.carousel-item img{aspect-ratio:4/3;object-fit:cover}
+
+/* Imagens: o atributo height do HTML esticava as fotos; a altura passa a ser proporcional */
+.card-img-top,.carousel-item img,.modal-body img{height:auto}
+.card-img-top{aspect-ratio:4/3;object-fit:cover}
+.carousel{max-width:36rem}
+
+.receita-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media (min-width:768px){.receita-img{border-top-left-radius:var(--bs-card-inner-border-radius);border-bottom-left-radius:var(--bs-card-inner-border-radius)}}

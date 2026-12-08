@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <meta name="description" content="Conheça o Varadouro e fale com a nossa equipe.">
+  <title>Sobre e contato | Varadouro</title>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cabecalho.css">
+  <link rel="stylesheet" href="css/rodape.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Ir para o conteúdo principal</a>
+  <!-- Cabeçalho: logo, menu (hambúrguer no celular, dropdown em Parcerias) e botão Fazer pedido -->
+  <div class="pagina">
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a class="cabecalho__logo" href="index.html" aria-label="Varadouro, página inicial">
+        <img src="img/logo.png" alt="" width="56" height="56"><span>Varadouro</span>
+      </a>
+      <button class="menu__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <svg class="menu__icone" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a class="menu__link" href="index.html">Início</a></li>
+          <li><a class="menu__link" href="sobre.html" aria-current="page">Sobre e contato</a></li>
+          <li class="menu__item--sub"><a class="menu__link" href="parcerias.html">Parcerias</a>
+            <ul class="submenu">
+              <li><a href="parcerias.html#fornecedores">Fornecedores</a></li>
+              <li><a href="parcerias.html#parceiros">Parceiros</a></li>
+              <li><a href="seja-parceiro.html">Seja parceiro</a></li>
+            </ul>
+          </li>
+          <li class="menu__item--sub"><a class="menu__link" href="catalogo.html">Explorar</a>
+            <ul class="submenu">
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li><a href="receitas.html">Receitas</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <a class="botao cabecalho__pedido" href="pedido.html">Fazer pedido</a>
+    </div>
+  </header>
+  <!-- Conteúdo principal da página -->
+  <main id="conteudo" class="container">
+    <article aria-labelledby="t-sobre">
+      <h1 id="t-sobre">Sobre o Varadouro</h1>
+      <!-- Propriedade float: a figura flutua à esquerda do texto -->
+      <figure class="flutuante">
+        <img src="img/paginas/trilha-varadouro.jpg" alt="Trilha aberta na mata entre árvores altas da floresta, um varadouro" width="1200" height="675" loading="lazy">
+        <figcaption>Um varadouro: a trilha aberta na mata que dá nome à loja.</figcaption>
+      </figure>
+      <p class="texto-justificado">O Varadouro reúne, em um só lugar, produtos da floresta e da roça acreana: castanha-da-amazônia, farinhas de mandioca, polpas de frutas regionais e mel de abelhas nativas. Trabalhamos com fornecedores de diferentes regiões do Acre, escolhidos pelo lugar onde cada produto é cultivado ou coletado, e levamos tudo até Rio Branco, onde organizamos os pedidos de clientes e de parceiros.</p>
+      <p>Varadouro é o nome que se dá, na Amazônia, às trilhas abertas na mata. É esse o caminho que queremos ser: uma ligação simples e confiável entre quem produz e quem compra.</p>
+      <p class="texto-destaque"><strong>Do varadouro à sua mesa.</strong> <em>Origem conhecida, produto fresco, entrega com cuidado.</em></p>
+    </article>
+
+    <section aria-labelledby="t-numeros">
+      <h2 id="t-numeros">A loja em números</h2>
+      <dl class="numeros">
+        <div><dt>Produtos</dt><dd>7</dd></div>
+        <div><dt>Fornecedores</dt><dd>10</dd></div>
+        <div><dt>Municípios do Acre</dt><dd>9</dd></div>
+        <div><dt>Parceiros</dt><dd>8</dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-cadeia">
+      <h2 id="t-cadeia">Do produtor ao cliente</h2>
+      <p>Cada pedido segue um caminho curto e acompanhado:</p>
+      <ol class="passos">
+        <li><strong>Colheita e beneficiamento</strong><p>Os fornecedores do interior colhem, beneficiam e embalam os produtos perto de onde são produzidos.</p></li>
+        <li><strong>Reunião na capital</strong><p>Tudo chega ao armazém do Varadouro, em Rio Branco, onde é conferido e separado por pedido.</p></li>
+        <li><strong>Entrega</strong><p>O pedido segue para o cliente ou para o parceiro em até 5 dias úteis.</p></li>
+      </ol>
+    </section>
+
+    <!-- Títulos de h2 a h6 -->
+    <section aria-labelledby="t-entrega">
+      <h2 id="t-entrega">Entrega e retirada</h2>
+      <h3>Receber em casa</h3>
+      <p>Entregamos em Rio Branco e região.</p>
+      <h4>Prazo de entrega</h4>
+      <p>Até 5 dias úteis após a confirmação do pedido.</p>
+      <h5>Pagamento</h5>
+      <p>Pix, cartão ou dinheiro na entrega.</p>
+      <h6>Observação</h6>
+      <p><small>Em dias de chuva forte, o prazo pode aumentar.</small></p>
+    </section>
+
+    <!-- Links externos (abrem em nova aba) -->
+    <section aria-labelledby="t-saiba">
+      <h2 id="t-saiba">Para saber mais</h2>
+      <ul>
+        <li><a class="link-destaque" href="https://www.embrapa.br" target="_blank" rel="noopener">Embrapa</a>: pesquisa agropecuária no Brasil (abre em nova aba).</li>
+        <li><a class="link-destaque" href="https://www.ibge.gov.br" target="_blank" rel="noopener">IBGE</a>: dados sobre a produção agrícola e o extrativismo (abre em nova aba).</li>
+      </ul>
+    </section>
+
+    <!-- Contato: formulário com method, action, id, name e label -->
+    <section id="contato" aria-labelledby="t-contato">
+      <h2 id="t-contato">Fale com a gente</h2>
+      <div class="contato">
+        <form class="form" action="#" method="post" data-sucesso="Mensagem enviada! Responderemos em até 2 dias úteis.">
+          <p>Campos marcados com * são obrigatórios.</p>
+          <p><label for="nome">Nome *</label><input id="nome" name="nome" type="text" autocomplete="name" required></p>
+          <p><label for="email">E-mail *</label><input id="email" name="email" type="email" autocomplete="email" required></p>
+          <p><label for="telefone">Telefone (opcional)</label><input id="telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" maxlength="15" placeholder="(68) 99999-9999" data-mascara="telefone"></p>
+          <p><label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto"><option>Dúvida sobre pedido</option><option>Quero ser fornecedor</option><option>Quero ser parceiro</option><option>Outro assunto</option></select></p>
+          <p><label for="mensagem">Mensagem *</label><textarea id="mensagem" name="mensagem" rows="5" required></textarea></p>
+          <p><button class="botao" type="submit">Enviar mensagem</button></p>
+          <p class="status" role="status"></p>
+        </form>
+        <address class="contato__dados">
+          <strong>Loja e armazém</strong><br>Rua do Varadouro, 120, Centro<br>Rio Branco, Acre<br><br>
+          <strong>Telefone</strong><br>(68) 3000-0000<br><br>
+          <strong>E-mail</strong><br><a href="mailto:contato@varadouro.example">contato@varadouro.example</a><br><br>
+          <strong>Atendimento</strong><br>Segunda a sábado, das 8h às 18h
+        </address>
+      </div>
+    </section>
+  </main>
+<!-- Rodapé: marca, navegação, contato resumido e newsletter -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__colunas">
+        <div class="rodape__bloco">
+          <p class="rodape__marca">Varadouro</p>
+          <p>Sabores do Acre, com origem e qualidade.</p>
+        </div>
+        <nav class="rodape__bloco" aria-labelledby="rodape-navegue">
+          <h2 class="rodape__titulo" id="rodape-navegue">Navegue</h2>
+          <ul class="rodape__lista">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre e contato</a></li>
+            <li><a href="parcerias.html">Parcerias</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="receitas.html">Receitas</a></li>
+            <li><a href="seja-parceiro.html">Seja parceiro</a></li>
+          </ul>
+        </nav>
+        <div class="rodape__bloco">
+          <h2 class="rodape__titulo">Contato</h2>
+          <p class="rodape__contato">Rio Branco, Acre<br><a href="sobre.html#contato">Endereço, telefone e formulário</a></p>
+        </div>
+      </div>
+      <form class="rodape__newsletter" action="#" method="post" data-sucesso="Inscrição feita! Você receberá as novidades por e-mail.">
+        <label class="rodape__titulo" for="news-email">Receba novidades e ofertas</label>
+        <div class="rodape__campos">
+          <input id="news-email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" required>
+          <button class="botao" type="submit">Quero receber</button>
+        </div>
+        <p class="status" role="status"></p>
+      </form>
+      <p class="rodape__direitos">© 2026 Varadouro. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  </div>
+</body>
+</html>

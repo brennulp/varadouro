@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <meta name="description" content="Escolha os produtos do Acre, informe seus dados e confirme o pedido.">
+  <title>Fazer pedido | Varadouro</title>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cabecalho.css">
+  <link rel="stylesheet" href="css/rodape.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Ir para o conteúdo principal</a>
+  <!-- Cabeçalho: logo, menu (hambúrguer no celular, dropdown em Parcerias) e botão Fazer pedido -->
+  <div class="pagina">
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a class="cabecalho__logo" href="index.html" aria-label="Varadouro, página inicial">
+        <img src="img/logo.png" alt="" width="56" height="56"><span>Varadouro</span>
+      </a>
+      <button class="menu__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <svg class="menu__icone" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a class="menu__link" href="index.html">Início</a></li>
+          <li><a class="menu__link" href="sobre.html">Sobre e contato</a></li>
+          <li class="menu__item--sub"><a class="menu__link" href="parcerias.html">Parcerias</a>
+            <ul class="submenu">
+              <li><a href="parcerias.html#fornecedores">Fornecedores</a></li>
+              <li><a href="parcerias.html#parceiros">Parceiros</a></li>
+              <li><a href="seja-parceiro.html">Seja parceiro</a></li>
+            </ul>
+          </li>
+          <li class="menu__item--sub"><a class="menu__link" href="catalogo.html">Explorar</a>
+            <ul class="submenu">
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li><a href="receitas.html">Receitas</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <a class="botao cabecalho__pedido" href="pedido.html" aria-current="page">Fazer pedido</a>
+    </div>
+  </header>
+  <!-- Conteúdo principal da página -->
+  <main id="conteudo" class="container">
+    <h1>Fazer pedido</h1>
+    <p>Escolha os produtos, informe seus dados e confirme. O total é calculado automaticamente.</p>
+    <!-- Formulário do pedido: JavaScript calcula o total e valida CPF e telefone -->
+    <form id="form-pedido" class="pedido" action="#" method="post">
+      <div class="pedido__etapas">
+        <fieldset>
+          <legend>1. Escolha os produtos</legend>
+          <div class="tabela-rolavel" tabindex="0" role="region" aria-label="Tabela de produtos">
+          <table>
+            <caption class="so-leitor">Produtos disponíveis, preços e quantidades</caption>
+            <thead><tr><th scope="col">Produto</th><th scope="col">Preço</th><th scope="col">Quantidade</th><th scope="col">Subtotal</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><label for="q-castanha">Castanha-da-amazônia 200 g</label></th><td>R$ 24,00</td>
+              <td><input class="qtd" id="q-castanha" name="castanha" type="number" min="0" max="99" value="0" data-nome="Castanha-da-amazônia 200 g" data-preco="24"></td><td class="sub">R$ 0,00</td></tr>
+            <tr><th scope="row"><label for="q-farinha-branca">Farinha branca 1 kg</label></th><td>R$ 9,00</td>
+              <td><input class="qtd" id="q-farinha-branca" name="farinha-branca" type="number" min="0" max="99" value="0" data-nome="Farinha branca 1 kg" data-preco="9"></td><td class="sub">R$ 0,00</td></tr>
+            <tr><th scope="row"><label for="q-farinha-amarela">Farinha amarela 1 kg</label></th><td>R$ 10,00</td>
+              <td><input class="qtd" id="q-farinha-amarela" name="farinha-amarela" type="number" min="0" max="99" value="0" data-nome="Farinha amarela 1 kg" data-preco="10"></td><td class="sub">R$ 0,00</td></tr>
+            <tr><th scope="row"><label for="q-acai">Polpa de açaí 400 g</label></th><td>R$ 18,00</td>
+              <td><input class="qtd" id="q-acai" name="acai" type="number" min="0" max="99" value="0" data-nome="Polpa de açaí 400 g" data-preco="18"></td><td class="sub">R$ 0,00</td></tr>
+            <tr><th scope="row"><label for="q-mel">Mel de abelha sem ferrão 250 ml</label></th><td>R$ 38,00</td>
+              <td><input class="qtd" id="q-mel" name="mel" type="number" min="0" max="99" value="0" data-nome="Mel de abelha sem ferrão 250 ml" data-preco="38"></td><td class="sub">R$ 0,00</td></tr>
+            <tr><th scope="row"><label for="q-cafe">Café acreano 250 g</label></th><td>R$ 19,00</td>
+              <td><input class="qtd" id="q-cafe" name="cafe" type="number" min="0" max="99" value="0" data-nome="Café acreano 250 g" data-preco="19"></td><td class="sub">R$ 0,00</td></tr>
+            <tr><th scope="row"><label for="q-cupuacu">Polpa de cupuaçu 400 g</label></th><td>R$ 16,00</td>
+              <td><input class="qtd" id="q-cupuacu" name="cupuacu" type="number" min="0" max="99" value="0" data-nome="Polpa de cupuaçu 400 g" data-preco="16"></td><td class="sub">R$ 0,00</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p class="aviso">Em breve: polpa de buriti, banana, mandioca descascada, milho, arroz, feijão, farinha de tapioca, óleo vegetal, sementes amazônicas e molho de pimenta.</p>
+        </fieldset>
+        <fieldset class="form">
+          <legend>2. Seus dados</legend>
+          <p><label for="cliente">Nome completo *</label><input id="cliente" name="cliente" type="text" autocomplete="name" required></p>
+          <p><label for="email-cliente">E-mail *</label><input id="email-cliente" name="email" type="email" autocomplete="email" required></p>
+          <p><label for="cpf">CPF *</label><input id="cpf" name="cpf" type="text" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" autocomplete="off" data-mascara="cpf" required></p>
+          <p><label for="tel-cliente">Telefone ou WhatsApp</label><input id="tel-cliente" name="telefone" type="tel" autocomplete="tel" inputmode="tel" maxlength="15" placeholder="(68) 99999-9999" data-mascara="telefone"></p>
+        </fieldset>
+        <fieldset class="form">
+          <legend>3. Entrega ou retirada</legend>
+          <p class="opcao"><input id="entrega" name="recebimento" type="radio" value="entrega" checked><label for="entrega">Receber em casa</label></p>
+          <p class="opcao"><input id="retirada" name="recebimento" type="radio" value="retirada"><label for="retirada">Retirar na loja</label></p>
+          <div id="campos-entrega">
+            <p><label for="cep">CEP</label><input id="cep" name="cep" type="text" inputmode="numeric" autocomplete="postal-code"></p>
+            <p><label for="rua">Rua e número *</label><input id="rua" name="rua" type="text" autocomplete="street-address" required></p>
+            <p><label for="bairro">Bairro</label><input id="bairro" name="bairro" type="text"></p>
+            <p><label for="cidade">Cidade</label><input id="cidade" name="cidade" type="text" value="Rio Branco" autocomplete="address-level2"></p>
+          </div>
+          <p id="info-retirada" hidden>Retirada na Rua do Varadouro, 120, Centro, Rio Branco, de segunda a sábado, das 8h às 18h.</p>
+        </fieldset>
+        <fieldset>
+          <legend>4. Pagamento</legend>
+          <p class="opcao"><input id="pix" name="pagamento" type="radio" value="pix" checked><label for="pix">Pix</label></p>
+          <p class="opcao"><input id="cartao" name="pagamento" type="radio" value="cartao"><label for="cartao">Cartão de crédito ou débito</label></p>
+          <p class="opcao"><input id="dinheiro" name="pagamento" type="radio" value="dinheiro"><label for="dinheiro">Dinheiro na entrega</label></p>
+        </fieldset>
+      </div>
+      <aside class="resumo" aria-labelledby="t-resumo">
+        <h2 id="t-resumo">Resumo do pedido</h2>
+        <ul id="resumo-lista"><li>Nenhum produto selecionado.</li></ul>
+        <p class="resumo__total">Total <strong id="total">R$ 0,00</strong></p>
+        <button class="botao" type="submit">Confirmar pedido</button>
+        <p id="mensagem" role="status"></p>
+      </aside>
+    </form>
+  </main>
+<!-- Rodapé: marca, navegação, contato resumido e newsletter -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__colunas">
+        <div class="rodape__bloco">
+          <p class="rodape__marca">Varadouro</p>
+          <p>Sabores do Acre, com origem e qualidade.</p>
+        </div>
+        <nav class="rodape__bloco" aria-labelledby="rodape-navegue">
+          <h2 class="rodape__titulo" id="rodape-navegue">Navegue</h2>
+          <ul class="rodape__lista">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre e contato</a></li>
+            <li><a href="parcerias.html">Parcerias</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="receitas.html">Receitas</a></li>
+            <li><a href="seja-parceiro.html">Seja parceiro</a></li>
+          </ul>
+        </nav>
+        <div class="rodape__bloco">
+          <h2 class="rodape__titulo">Contato</h2>
+          <p class="rodape__contato">Rio Branco, Acre<br><a href="sobre.html#contato">Endereço, telefone e formulário</a></p>
+        </div>
+      </div>
+      <form class="rodape__newsletter" action="#" method="post" data-sucesso="Inscrição feita! Você receberá as novidades por e-mail.">
+        <label class="rodape__titulo" for="news-email">Receba novidades e ofertas</label>
+        <div class="rodape__campos">
+          <input id="news-email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" required>
+          <button class="botao" type="submit">Quero receber</button>
+        </div>
+        <p class="status" role="status"></p>
+      </form>
+      <p class="rodape__direitos">© 2026 Varadouro. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  </div>
+</body>
+</html>
